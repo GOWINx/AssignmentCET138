@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head><meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Interactive digital book for Full Stack Development: HTML, CSS, JavaScript, Bootstrap." />
+  <meta name="author" content="Your Brand" />
+  <title>Full Stack Digital Book</title>
+  <link rel="icon" href="../assets/img/favicon.ico" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/line-numbers/prism-line-numbers.css" rel="stylesheet" />
+  <link href="../assets/css/styles.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></head>
+    <body class="bg-light">
+      <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+        <div class="container-fluid">
+          <a class="navbar-brand fw-bold" href="../index.html">CodeWith<span class="text-primary">GOWIN</span></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarsExample">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link active fw-semibold" href="./fullstack.html">Intro</a></li>
+              <li class="nav-item"><a class="nav-link " href="./html.html">HTML</a></li>
+              <li class="nav-item"><a class="nav-link " href="./css.html">CSS</a></li>
+              <li class="nav-item"><a class="nav-link " href="./javascript.html">JavaScript</a></li>
+              <li class="nav-item"><a class="nav-link " href="./bootstrap.html">Bootstrap</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="container-fluid">
+        <div class="row">
+          <aside class="col-lg-3 col-xl-2 border-end bg-white p-0">
+            <div class="list-group list-group-flush rounded-0 sticky-top" style="top:57px;">
+              <a href="./fullstack.html" class="list-group-item list-group-item-action active">Introduction</a>
+              <a href="./html.html" class="list-group-item list-group-item-action ">HTML</a>
+              <a href="./css.html" class="list-group-item list-group-item-action ">CSS</a>
+              <a href="./javascript.html" class="list-group-item list-group-item-action ">JavaScript</a>
+              <a href="./bootstrap.html" class="list-group-item list-group-item-action ">Bootstrap</a>
+            </div>
+          </aside>
+          <main class="col-lg-9 col-xl-10 p-4">
+  <section class="mb-4">
+    <h1 class="fw-bold">Introduction to Full Stack Development</h1>
+    <p class="lead">From idea to deployment: understand the roles, layers, and workflows in modern web apps.</p>
+  </section>
+   <section id="what-is-fullstack" class="mb-4">
+    <h2>What is Full Stack?</h2>
+    <p>Full stack development spans the <strong>front end</strong> (interfaces users see), the <strong>back end</strong> (servers, APIs, business logic), and supporting layers like databases, authentication, CI/CD, and cloud hosting. In this beginner-friendly book, we focus primarily on client-side technologies (HTML, CSS, JavaScript, Bootstrap) and provide a high-level map of the full system.</p>
+    <ul>
+      <li><strong>Front End:</strong> Structure (HTML), presentation (CSS), and behavior (JavaScript).</li>
+      <li><strong>Back End:</strong> APIs, authentication, and data persistence.</li>
+      <li><strong>DevOps:</strong> building, bundling, testing, deploying, and monitoring.</li>
+    </ul>
+
+      <section id="architecture" class="mb-4">
+    <h2>Architecture at a Glance</h2>
+    <p>Typical web architecture includes a browser client, CDN for static assets, an API gateway, application servers, and a database layer. Even when you start with front-end only, understanding the bigger picture helps you make better decisions.</p>
+    <div class="alert alert-info">Tip: Learn to separate concerns: content (HTML), style (CSS), and logic (JS). This improves maintainability.</div>
+  </section>
+  </section>
+  <section id="map" class="mb-4">
+    <h2>Skill Map</h2>
+    <ol>
+      <li><strong>UI Layer</strong>: HTML (structure), CSS (styles), JS (behavior).</li>
+      <li><strong>Data Layer</strong>: APIs, JSON, HTTP methods, authentication.</li>
+      <li><strong>DevOps</strong>: version control (Git), CI/CD, hosting (static & serverless).</li>
+    </ol>
+  </section>
+
+  <section id="workflow" class="mb-4">
+    <h2>Developer Workflow</h2>
+    <ol>
+      <li>Plan features and UI flows.</li>
+      <li>Design semantic HTML and accessible structures.</li>
+      <li>Style with responsive CSS and Bootstrap utilities.</li>
+      <li>Add behavior with JavaScript (DOM, events, fetch).</li>
+      <li>Test across devices, then optimize and deploy (e.g., GitHub Pages/Netlify).</li>
+    </ol>
+  </section>
+
+  <section id="mern-stack" class="mb-4">
+    <h2>MERN Stack Overview</h2>
+    <p>The <strong>MERN stack</strong> is a popular full stack JavaScript framework used for building modern web applications. It combines four key technologies that work seamlessly together:</p>
+    <ul>
+      <li><strong>MongoDB:</strong> NoSQL database used to store application data in JSON-like documents.</li>
+      <li><strong>Express.js:</strong> A lightweight back-end framework for building APIs and handling server-side logic.</li>
+      <li><strong>React.js:</strong> A front-end library for building dynamic and reusable user interfaces.</li>
+      <li><strong>Node.js:</strong> A runtime environment that allows running JavaScript on the server.</li>
+    </ul>
+    <p>This stack is entirely JavaScript-based, making it efficient for developers to use one language across both the client and server. A typical MERN application flow:</p>
+    <ol>
+      <li>User interacts with the UI built in React.</li>
+      <li>React sends HTTP requests to Express routes on the server.</li>
+      <li>Express processes the request, interacts with MongoDB, and returns data.</li>
+      <li>React updates the UI dynamically based on the server response.</li>
+    </ol>
+    <div class="alert alert-success">Tip: Mastering the MERN stack helps you transition from front-end only projects to full-stack development.</div>
+  </section>
+  
+
+  
+  <section id="http" class="mb-4">
+    <h2>HTTP in 60 seconds</h2>
+    <pre class="line-numbers"><code class="language-text">GET /articles   → list
+POST /articles  → create
+GET /articles/1 → read
+PUT /articles/1 → update
+DELETE /articles/1 → delete</code></pre>
+  </section>
+    <section class="mb-4">
+    <h3>Sample: Fetching data from a public API (front-end only)</h3>
+    <p>This example demonstrates fetching JSON and rendering a list.</p>
+    <pre class="line-numbers"><code class="language-js">async function loadUsers(){
+  const res = await fetch('https://jsonplaceholder.typicode.com/users');
+  const users = await res.json();
+  const list = document.getElementById('user-list');
+  list.innerHTML = users.map(u =&gt; `&lt;li&gt;${u.name} — ${u.email}&lt;/li&gt;`).join('');
+}
+loadUsers();</code></pre>
+    <div class="card p-3 mt-3">
+      <ul id="user-list" class="mb-0"><li>Open in your own page to run.</li></ul>
+    </div>
+  </section>
+  <section id="deploy" class="mb-4">
+    <h2>Deployment Options</h2>
+    <ul>
+      <li><strong>Static Hosting</strong> (GitHub Pages/Netlify) — ideal for this project.</li>
+      <li><strong>Serverless APIs</strong> when you add backend later.</li>
+    </ul>
+  </section>
+  <div class="card my-4 shadow-sm">
+  <div class="card-header bg-white"><strong>Try It Yourself (HTML + CSS + JS)</strong></div>
+  <div class="card-body">
+    <textarea class="form-control" rows="12" data-tryit="html"><!DOCTYPE html>
+<html>
+<head><meta charset="utf-8">
+<style>
+  body { font-family: system-ui; margin: 2rem; }
+  .counter { display: inline-flex; gap: .5rem; align-items: center; border: 1px solid #ddd; padding: .5rem 1rem; border-radius: 999px; }
+  button { padding: .5rem .75rem; border: 0; border-radius: 8px; }
+</style>
+</head>
+<body>
+  <div class="counter">
+    <button id="dec">-</button>
+    <span id="val">0</span>
+    <button id="inc">+</button>
+  </div>
+  <script>
+    let val = 0;
+    const elVal = document.getElementById('val');
+    document.getElementById('inc').onclick = () => { val++; elVal.textContent = val; };
+    document.getElementById('dec').onclick = () => { val--; elVal.textContent = val; };
+  </script>
+</body>
+</html></textarea>
+    <div class="d-flex gap-2 mt-3">
+      <button class="btn btn-primary" data-tryit-run>Run</button>
+      <button class="btn btn-outline-secondary" data-tryit-reset>Reset</button>
+    </div>
+    <div class="ratio ratio-16x9 mt-3"><iframe class="border rounded" data-tryit-output></iframe></div>
+  </div>
+</div>
+  <div class="d-flex justify-content-between mt-5">
+    <a class="btn btn-outline-secondary" href="../index.html">← Back to Home</a>
+    <a class="btn btn-primary" href="./html.html">Next: HTML →</a>
+  </div>
+</main>
+        </div>
+      </div>
+      <footer class="footer mt-5">
+        <div class="container py-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <div class="text-muted small">© <span id="year"></span> CodeWithGowin  • Built for learners</div>
+          <div class="small">
+            <a href="privacy.html" class="text-decoration-none">Privacy</a>
+          </div>
+        </div>
+      </footer>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
+      <script src="../assets/js/tryit.js"></script>
+      <script src="../assets/js/main.js"></script>
+    </body>
+    </html>

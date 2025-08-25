@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Interactive digital book for Full Stack Development: HTML, CSS, JavaScript, Bootstrap." />
+  <meta name="author" content="Your Brand" />
+  <title>Full Stack Digital Book</title>
+  <link rel="icon" href="../assets/img/favicon.ico" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/line-numbers/prism-line-numbers.css" rel="stylesheet" />
+  <link href="../assets/css/styles.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></head>
+<body class="bg-light">
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="../index.html">CodeWith<span class="text-primary">GOWIN</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsExample">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link " href="./fullstack.html">Intro</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="./html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link " href="./css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link " href="./javascript.html">JavaScript</a></li>
+          <li class="nav-item"><a class="nav-link " href="./bootstrap.html">Bootstrap</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container-fluid">
+    <div class="row">
+      <aside class="col-lg-3 col-xl-2 border-end bg-white p-0">
+        <div class="list-group list-group-flush rounded-0 sticky-top" style="top:57px;">
+          <a href="./fullstack.html" class="list-group-item list-group-item-action ">Introduction</a>
+          <a href="./html.html" class="list-group-item list-group-item-action active">HTML</a>
+          <a href="./css.html" class="list-group-item list-group-item-action ">CSS</a>
+          <a href="./javascript.html" class="list-group-item list-group-item-action ">JavaScript</a>
+          <a href="./bootstrap.html" class="list-group-item list-group-item-action ">Bootstrap</a>
+        </div>
+      </aside>
+      <main class="col-lg-9 col-xl-10 p-4">
+  <section class="mb-4">
+    <h1 class="fw-bold">HTML — Structure & Semantics</h1>
+    <p class="lead">Write meaningful markup so browsers, search engines, and assistive tech understand your content.</p>
+    <p>
+      <strong>HTML (HyperText Markup Language)</strong> is the foundation of every website. 
+      It defines the structure and meaning of content on a page. 
+      HTML is not a programming language but a <em>markup language</em>, which means it uses tags to “mark up” content. 
+      Browsers then interpret these tags to display text, images, forms, and multimedia correctly.  
+    </p>
+    <p>
+      A good understanding of HTML is critical for web developers because it ensures accessibility, SEO, and clean structure. 
+      HTML works together with CSS (for styling) and JavaScript (for interactivity).
+    </p>
+  </section>
+
+  <section id="semantics" class="mb-4">
+    <h2>Semantic Sections</h2>
+    <p>
+      Semantic tags describe the purpose of content instead of just how it looks. 
+      For example, <code>&lt;header&gt;</code> indicates a top section, 
+      while <code>&lt;main&gt;</code> holds the main content. 
+      This improves accessibility and makes the document easier to maintain.
+    </p>
+    <pre class="line-numbers"><code class="language-markup">&lt;header&gt;Brand, site-wide nav&lt;/header&gt;
+&lt;main&gt;
+  &lt;article&gt;Independent, reusable content&lt;/article&gt;
+  &lt;aside&gt;Related info&lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;Legal links, contacts&lt;/footer&gt;</code></pre>
+  </section>
+
+  <section id="forms" class="mb-4">
+    <h2>Forms: Labels, Inputs, Validation</h2>
+    <p>
+      Forms are used to collect user input. 
+      Labels must always be linked to inputs for accessibility. 
+      Validation attributes like <code>required</code>, <code>minlength</code>, and <code>type="email"</code> help ensure correct data entry before submission.
+    </p>
+    <pre class="line-numbers"><code class="language-markup">&lt;form action="#" method="post"&gt;
+  &lt;label for="name"&gt;Name&lt;/label&gt;
+  &lt;input id="name" name="name" required minlength="2" /&gt;
+
+  &lt;label for="email"&gt;Email&lt;/label&gt;
+  &lt;input id="email" name="email" type="email" required /&gt;
+
+  &lt;label&gt;Track&lt;/label&gt;
+  &lt;select name="track"&gt;
+    &lt;option&gt;Frontend&lt;/option&gt;
+    &lt;option&gt;Backend&lt;/option&gt;
+  &lt;/select&gt;
+
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+  </section>
+
+  <section id="tables" class="mb-4">
+    <h2>Tables: Accessible structure</h2>
+    <p>
+      Tables display tabular data such as reports or schedules. 
+      Always use <code>&lt;caption&gt;</code> for description, <code>&lt;thead&gt;</code> for headers, and <code>&lt;th scope&gt;</code> attributes to help screen readers.
+    </p>
+    <pre class="line-numbers"><code class="language-markup">&lt;table&gt;
+  &lt;caption&gt;Student Scores&lt;/caption&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;Name&lt;/th&gt;&lt;th scope="col"&gt;Score&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;&lt;tr&gt;&lt;th scope="row"&gt;Asha&lt;/th&gt;&lt;td&gt;92&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+  </section>
+
+  <section id="a11y" class="mb-4">
+    <h2>Accessibility Essentials</h2>
+    <p>
+      Accessibility ensures that all users, including those with disabilities, can use your site. 
+      HTML provides attributes and structure that make content accessible to screen readers and assistive technologies.
+    </p>
+    <ul>
+      <li>Use proper <code>&lt;label&gt;</code> and form controls.</li>
+      <li>Images need descriptive <code>alt</code> text.</li>
+      <li>Headings must be hierarchical (H1→H2→H3…).</li>
+      <li>Use ARIA attributes (<code>role</code>, <code>aria-label</code>) where native HTML is insufficient.</li>
+    </ul>
+  </section>
+
+  <section id="summary" class="mb-4">
+    <h2>Summary</h2>
+    <p>
+      HTML is the backbone of web pages. 
+      Semantic elements give meaning, forms collect input, tables structure data, and accessibility practices make content usable for everyone. 
+      Mastering these fundamentals prepares you to integrate CSS and JavaScript effectively.
+    </p>
+  </section>
+
+  <div class="card my-4 shadow-sm">
+  <div class="card-header bg-white"><strong>Try It Yourself</strong></div>
+  <div class="card-body">
+    <textarea class="form-control" rows="8" data-tryit="html"><!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>My Page</title></head>
+<body>
+  <h1>Hello Full Stack!</h1>
+  <p>Modify me and click Run.</p>
+</body>
+</html></textarea>
+    <div class="d-flex gap-2 mt-3">
+      <button class="btn btn-primary" data-tryit-run>Run</button>
+      <button class="btn btn-outline-secondary" data-tryit-reset>Reset</button>
+    </div>
+    <div class="ratio ratio-16x9 mt-3"><iframe class="border rounded" data-tryit-output></iframe></div>
+  </div>
+</div>
+  <div class="d-flex justify-content-between mt-5">
+    <a class="btn btn-outline-secondary" href="./fullstack.html">← Previous: Intro</a>
+    <a class="btn btn-primary" href="./css.html">Next: CSS →</a>
+  </div>
+</main>
+    </div>
+  </div>
+  <footer class="footer mt-5">
+    <div class="container py-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <div class="text-muted small">© <span id="year"></span> CodeWithGowin  • Built for learners</div>
+      <div class="small">
+        <a href="privacy.html" class="text-decoration-none">Privacy</a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
+  <script src="../assets/js/tryit.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

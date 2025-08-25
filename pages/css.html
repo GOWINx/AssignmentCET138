@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Interactive digital book for Full Stack Development: HTML, CSS, JavaScript, Bootstrap." />
+  <meta name="author" content="Your Brand" />
+  <title>Full Stack Digital Book</title>
+  <link rel="icon" href="../assets/img/favicon.ico" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/line-numbers/prism-line-numbers.css" rel="stylesheet" />
+  <link href="../assets/css/styles.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"></head>
+<body class="bg-light">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="../index.html">CodeWith<span class="text-primary">GOWIN</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsExample">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link " href="./fullstack.html">Intro</a></li>
+          <li class="nav-item"><a class="nav-link " href="./html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="./css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link " href="./javascript.html">JavaScript</a></li>
+          <li class="nav-item"><a class="nav-link " href="./bootstrap.html">Bootstrap</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main layout -->
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Sidebar -->
+      <aside class="col-lg-3 col-xl-2 border-end bg-white p-0">
+        <div class="list-group list-group-flush rounded-0 sticky-top" style="top:57px;">
+          <a href="./fullstack.html" class="list-group-item list-group-item-action ">Introduction</a>
+          <a href="./html.html" class="list-group-item list-group-item-action ">HTML</a>
+          <a href="./css.html" class="list-group-item list-group-item-action active">CSS</a>
+          <a href="./javascript.html" class="list-group-item list-group-item-action ">JavaScript</a>
+          <a href="./bootstrap.html" class="list-group-item list-group-item-action ">Bootstrap</a>
+        </div>
+      </aside>
+
+      <!-- Content -->
+      <main class="col-lg-9 col-xl-10 p-4">
+        <section class="mb-4">
+          <h1 class="fw-bold">CSS — Presentation & Layout</h1>
+          <p class="lead">Master the box model, selectors, typography, layout systems, and responsive design.</p>
+        </section>
+        <!-- Introduction / Theory about CSS -->
+<section id="intro-css" class="mb-5">
+  <h2>Why CSS Makes Websites Attractive</h2>
+  <p>
+    CSS (Cascading Style Sheets) is the language that brings life to your website’s design. 
+    While HTML provides structure, CSS controls colors, spacing, typography, and layouts. 
+    It helps transform a plain document into a visually appealing and user-friendly interface.
+  </p>
+  <p>
+    With CSS you can:
+  </p>
+  <ul>
+    <li><strong>Control layout</strong> — position elements using Flexbox and Grid.</li>
+    <li><strong>Enhance typography</strong> — choose fonts, set sizes, and improve readability.</li>
+    <li><strong>Add colors & themes</strong> — apply branding with variables and palettes.</li>
+    <li><strong>Create responsiveness</strong> — ensure designs adapt to mobiles, tablets, and desktops.</li>
+    <li><strong>Animate interactions</strong> — smooth transitions and keyframe animations increase engagement.</li>
+  </ul>
+  <p>
+    In short, CSS bridges the gap between structure and creativity, making websites not only functional 
+    but also delightful to use.
+  </p>
+</section>
+
+
+        <!-- Box Model -->
+        <section id="box-model" class="mb-4">
+          <h2>Box Model & Sizing</h2>
+          <pre class="line-numbers"><code class="language-css">* { box-sizing: border-box; }
+.card { padding: 1rem; border: 1px solid #ddd; border-radius: 12px; }</code></pre>
+        </section>
+
+        <!-- Variables -->
+        <section id="variables" class="mb-4">
+          <h2>CSS Variables & Theming</h2>
+          <pre class="line-numbers"><code class="language-css">:root { --brand: #0d6efd; }
+.button { background: var(--brand); }</code></pre>
+        </section>
+
+        <!-- Selectors -->
+        <section id="selectors" class="mb-4">
+          <h2>Selectors</h2>
+          <p>Selectors define which elements CSS rules apply to.</p>
+          <pre class="line-numbers"><code class="language-css">/* Universal */
+* { margin:0; padding:0; }
+
+/* Class */
+.title { font-weight: bold; }
+
+/* ID */
+#main { padding: 20px; }
+
+/* Attribute */
+input[type="text"] { border:1px solid #ccc; }
+
+/* Descendant */
+nav a { color: blue; }</code></pre>
+        </section>
+
+        <!-- Typography -->
+        <section id="typography" class="mb-4">
+          <h2>Typography</h2>
+          <pre class="line-numbers"><code class="language-css">body { font-family: 'Inter', sans-serif; line-height:1.6; }
+h1 { font-size:2.5rem; font-weight:800; }
+p { font-size:1rem; color:#555; }</code></pre>
+        </section>
+
+        <!-- Layout -->
+        <section id="layout" class="mb-4">
+          <h2>Flexbox & Grid</h2>
+          <pre class="line-numbers"><code class="language-css">.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 1rem; }
+.flex { display:flex; gap:.5rem; align-items:center; }</code></pre>
+        </section>
+
+        <!-- Responsive -->
+        <section id="responsive" class="mb-4">
+          <h2>Responsive Design (Media Queries)</h2>
+          <pre class="line-numbers"><code class="language-css">@media (max-width:768px) {
+  body { font-size:14px; }
+  .grid { grid-template-columns:1fr; }
+}</code></pre>
+        </section>
+
+        <!-- Animations -->
+        <section id="animations" class="mb-4">
+          <h2>Transitions & Animations</h2>
+          <pre class="line-numbers"><code class="language-css">.btn { transition: transform .2s; }
+.btn:hover { transform: translateY(-2px); }
+
+@keyframes fadeIn {
+  from { opacity:0; }
+  to { opacity:1; }
+}
+.alert { animation: fadeIn 1s ease-in-out; }</code></pre>
+        </section>
+
+        <!-- Pseudo classes/elements -->
+        <section id="pseudo" class="mb-4">
+          <h2>Pseudo-classes & Pseudo-elements</h2>
+          <pre class="line-numbers"><code class="language-css">a:hover { color:red; }
+input:focus { outline:2px solid #0d6efd; }
+
+p::first-line { font-weight:bold; }
+h1::after { content:" ✨"; }</code></pre>
+        </section>
+
+        <!-- Try It Yourself -->
+        <div class="card my-4 shadow-sm">
+          <div class="card-header bg-white"><strong>Try It Yourself (HTML + CSS)</strong></div>
+          <div class="card-body">
+            <textarea class="form-control" rows="10" data-tryit="html"><!DOCTYPE html>
+<html>
+<head><meta charset="utf-8">
+<style>
+  body { font-family: system-ui; margin: 2rem; }
+  .card { padding: 1rem; border: 1px solid #ddd; border-radius: 12px; }
+  .btn { padding: .5rem 1rem; border-radius: 999px; border: 0; background: #0d6efd; color: white; }
+  .btn:hover { filter: brightness(.9); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Styled Box</h1>
+    <p>Change the colors, borders, or fonts to see CSS effects.</p>
+    <button class="btn">Button</button>
+  </div>
+</body>
+</html></textarea>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn btn-primary" data-tryit-run>Run</button>
+              <button class="btn btn-outline-secondary" data-tryit-reset>Reset</button>
+            </div>
+            <div class="ratio ratio-16x9 mt-3"><iframe class="border rounded" data-tryit-output></iframe></div>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="d-flex justify-content-between mt-5">
+          <a class="btn btn-outline-secondary" href="./html.html">← Previous: HTML</a>
+          <a class="btn btn-primary" href="./javascript.html">Next: JavaScript →</a>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer mt-5">
+    <div class="container py-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <div class="text-muted small">© <span id="year"></span> CodeWithGowin  • Built for learners</div>
+      <div class="small">
+        <a href="privacy.html" class="text-decoration-none">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
+  <script src="../assets/js/tryit.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
